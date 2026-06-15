@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZCast Client Travel | Cheap Flights and Premium Deals</title>
+    <meta name="description" content="Book cheap flights with expert support. ATOL protected corporate rates and unlisted fares from the world\'s top airlines." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="page-shell">
+        <div id="global-header"></div>
+        <main>
+            <section id="home" class="hero-section">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-copy">
+                        <span class="eyebrow">Exclusive Corporate & Cheap Flight Deals</span>
+                        <h1>Find the lowest fares fast with agent-verified unlisted prices.</h1>
+                        <p>Unlock premium, private channel airfare and holiday packages with 24/7 support. Get the best corporate-rated journeys from London to all major gateways.</p>
+                        <div class="hero-stats">
+                            <div>
+                                <strong>4.9/5</strong>
+                                <span>Trustpilot Score</span>
+                            </div>
+                            <div>
+                                <strong>24/7</strong>
+                                <span>Expert Support</span>
+                            </div>
+                            <div>
+                                <strong>50k+</strong>
+                                <span>Flights Booked</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flight-widget card">
+                        <div class="flight-widget-tabs">
+                            <button class="tab active" type="button">Flights</button>
+                            <button class="tab" type="button">Holidays</button>
+                        </div>
+                        <form id="flight-form" class="flight-form">
+                            <div class="flight-grid">
+                                <label class="flight-field">
+                                    <span>From</span>
+                                    <div class="input-wrap" data-icon="⌖">
+                                        <input id="from-input" type="text" placeholder="London (LHR)" required />
+                                    </div>
+                                </label>
+                                <label class="flight-field">
+                                    <span>To</span>
+                                    <div class="input-wrap" data-icon="✈">
+                                        <input id="to-input" type="text" placeholder="Lagos (LOS)" required />
+                                    </div>
+                                </label>
+                                <label class="flight-field">
+                                    <span>Departure</span>
+                                    <div class="input-wrap" data-icon="📅">
+                                        <input id="date-input" type="date" required />
+                                    </div>
+                                </label>
+                                <label class="flight-field">
+                                    <span>Passengers</span>
+                                    <div class="input-wrap" data-icon="👤">
+                                        <select id="passenger-input">
+                                            <option>1 Passenger, Economy</option>
+                                            <option>2 Passengers, Premium Economy</option>
+                                            <option>1 Passenger, Business</option>
+                                            <option>2 Passengers, First Class</option>
+                                        </select>
+                                    </div>
+                                </label>
+                            </div>
+                            <button type="submit" class="button button-secondary button-full">Unlock Secret Fares</button>
+                            <p class="widget-note">*Prices optimized via private corporate channels.</p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section class="trust-strip">
+                <div class="trust-inner">
+                    <div class="trust-item">
+                        <div class="stars">★★★★★</div>
+                        <span>Trustpilot 5-Star Rating</span>
+                    </div>
+                    <div class="trust-item">
+                        <div class="badge">ATOL</div>
+                        <span>100% Financial Protection</span>
+                    </div>
+                    <div class="airline-row">
+                        <span>British Airways</span>
+                        <span>Virgin Atlantic</span>
+                        <span>Emirates</span>
+                        <span>Qatar</span>
+                        <span>Turkish Airlines</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="deals" class="deals-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-subtitle">Flash Sale</p>
+                        <h2>Daily Deals — Top routes with instant price drops</h2>
+                    </div>
+                    <a href="#contact" class="text-link">View all deals</a>
+                </div>
+                <div class="deals-grid">
+                    <article class="deal-card">
+                        <div class="deal-image"></div>
+                        <div class="deal-copy">
+                            <p class="deal-location">New York, USA</p>
+                            <span>Return from London LHR</span>
+                            <div class="deal-price">
+                                <span class="strike">£845</span>
+                                <strong>£599*</strong>
+                            </div>
+                            <button class="button button-primary-sm">Unlock This Fare</button>
+                        </div>
+                    </article>
+                    <article class="deal-card">
+                        <div class="deal-image deal-image-2"></div>
+                        <div class="deal-copy">
+                            <p class="deal-location">Lagos, Nigeria</p>
+                            <span>Non-stop from London</span>
+                            <div class="deal-price">
+                                <span class="strike">£765</span>
+                                <strong>£520*</strong>
+                            </div>
+                            <button class="button button-primary-sm">Unlock This Fare</button>
+                        </div>
+                    </article>
+                    <article class="deal-card">
+                        <div class="deal-image deal-image-3"></div>
+                        <div class="deal-copy">
+                            <p class="deal-location">Dubai, UAE</p>
+                            <span>Return from Manchester</span>
+                            <div class="deal-price">
+                                <span class="strike">£680</span>
+                                <strong>£429*</strong>
+                            </div>
+                            <button class="button button-primary-sm">Unlock This Fare</button>
+                        </div>
+                    </article>
+                    <article class="deal-card">
+                        <div class="deal-image deal-image-4"></div>
+                        <div class="deal-copy">
+                            <p class="deal-location">Singapore</p>
+                            <span>Return from London</span>
+                            <div class="deal-price">
+                                <span class="strike">£925</span>
+                                <strong>£695*</strong>
+                            </div>
+                            <button class="button button-primary-sm">Unlock This Fare</button>
+                        </div>
+                    </article>
+                    <article class="deal-card">
+                        <div class="deal-image deal-image-5"></div>
+                        <div class="deal-copy">
+                            <p class="deal-location">Manila, Philippines</p>
+                            <span>Return from London</span>
+                            <div class="deal-price">
+                                <span class="strike">£980</span>
+                                <strong>£745*</strong>
+                            </div>
+                            <button class="button button-primary-sm">Unlock This Fare</button>
+                        </div>
+                    </article>
+                    <article class="deal-card">
+                        <div class="deal-image deal-image-6"></div>
+                        <div class="deal-copy">
+                            <p class="deal-location">Paris, France</p>
+                            <span>Return from London</span>
+                            <div class="deal-price">
+                                <span class="strike">£345</span>
+                                <strong>£199*</strong>
+                            </div>
+                            <button class="button button-primary-sm">Unlock This Fare</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="how-it-works" class="how-section">
+                <div class="section-heading centered">
+                    <p class="section-subtitle">How it Works</p>
+                    <h2>Three easy steps to your perfect corporate itinerary</h2>
+                </div>
+                <div class="timeline-grid">
+                    <div class="timeline-card">
+                        <div class="timeline-pill">1</div>
+                        <h3>Submit Details</h3>
+                        <p>Tell us where you need to go and when. Our team sources the best private channel rates immediately.</p>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-pill secondary">2</div>
+                        <h3>Agent Optimization</h3>
+                        <p>We negotiate unlisted pricing, lower connection costs, and secure premium seats for your itinerary.</p>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-pill">3</div>
+                        <h3>Instant Confirmation</h3>
+                        <p>Receive your tailored itinerary through WhatsApp or phone with full ATOL and IATA protection.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="promo-section">
+                <div class="promo-card">
+                    <div class="promo-copy">
+                        <span class="eyebrow">Limited Holiday Offer</span>
+                        <h2>Secure your family summer vacation with 20% extra savings.</h2>
+                        <p>Book business class family itineraries to Dubai, Maldives, Singapore and enjoy premium service plus ATOL protection.</p>
+                        <div class="promo-actions">
+                            <a href="#contact" class="button button-secondary">Claim Discount</a>
+                            <a href="#deals" class="button button-outline">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="promo-countdown">
+                        <div class="countdown-top">
+                            <h3>Offer expires in</h3>
+                            <p>Hurry, these rebates reset daily.</p>
+                        </div>
+                        <div class="countdown-grid" id="countdown-timer">
+                            <div><span id="days">00</span><small>Days</small></div>
+                            <div><span id="hours">00</span><small>Hours</small></div>
+                            <div><span id="minutes">00</span><small>Minutes</small></div>
+                            <div><span id="seconds">00</span><small>Seconds</small></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="comparison-section">
+                <div class="section-heading centered">
+                    <p class="section-subtitle">Why choose ZCast</p>
+                    <h2>Human agent pricing versus expensive automated search engines</h2>
+                </div>
+                <div class="comparison-grid">
+                    <div class="comparison-card">
+                        <h3>Transparent Pricing</h3>
+                        <p>No hidden booking fees. Every quote includes fares, taxes and protection costs.</p>
+                    </div>
+                    <div class="comparison-card">
+                        <h3>Unlisted Corporate Rates</h3>
+                        <p>Access fares not visible on public search engines or retail aggregators.</p>
+                    </div>
+                    <div class="comparison-card">
+                        <h3>Real Agent Support</h3>
+                        <p>Phone and WhatsApp support at every stage, from booking to cancellations.</p>
+                    </div>
+                    <div class="comparison-card">
+                        <h3>Fast, Personalized Quotes</h3>
+                        <p>We tailor every itinerary, rather than offering generic algorithm recommendations.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="testimonials" class="testimonial-section">
+                <div class="section-heading centered">
+                    <p class="section-subtitle">Testimonials</p>
+                    <h2>What our clients say about premium travel support</h2>
+                </div>
+                <div class="testimonial-slider">
+                    <div class="testimonial-card active">
+                        <p>"Saved over £400 on flights to Nigeria compared to a public search tool. They even sorted our excess luggage and upgraded our seats. Outstanding service!"</p>
+                        <div class="testimonial-author">
+                            <strong>Adebayo J.</strong>
+                            <span>Verified Traveler</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"I was skeptical about unlisted rates, but the Business Class deal to Manila was unbeatable. Fast WhatsApp support made booking effortless."</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah M.</strong>
+                            <span>Executive Traveler</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Professional, efficient and reliable. They managed our complex corporate itinerary and saved us thousands. Highly recommended for business travel."</p>
+                        <div class="testimonial-author">
+                            <strong>Robert K.</strong>
+                            <span>Business Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="dot active" data-index="0"></button>
+                    <button class="dot" data-index="1"></button>
+                    <button class="dot" data-index="2"></button>
+                </div>
+            </section>
+        </main>
+            <div id="global-footer"></div>
+        </div>
+
+        <div class="modal-backdrop hidden" id="modal-backdrop">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close" aria-label="Close popup">×</button>
+            <div class="modal-content">
+                <h2 id="modal-title">Ready to book your fare?</h2>
+                <p>Click the button below to send your travel details directly via WhatsApp. Prefer a call? Use the phone link instead.</p>
+                <a class="button button-primary modal-whatsapp" id="whatsapp-link" href="#" target="_blank" rel="noreferrer">Message on WhatsApp</a>
+                <a class="modal-phone" href="tel:+442081234567">Call +44 (0) 208 123 4567</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const flightForm = document.getElementById('flight-form');
+        const whatsappLink = document.getElementById('whatsapp-link');
+        const modalBackdrop = document.getElementById('modal-backdrop');
+        const modalClose = document.getElementById('modal-close');
+
+        flightForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const from = document.getElementById('from-input').value.trim();
+            const to = document.getElementById('to-input').value.trim();
+            const date = document.getElementById('date-input').value;
+            const passengers = document.getElementById('passenger-input').value;
+
+            const message = `Hello ZCast,%0AI%20need%20a%20quote%20for%20a%20flight%20from%20${encodeURIComponent(from)}%20to%20${encodeURIComponent(to)}%20on%20${encodeURIComponent(date)}%20for%20${encodeURIComponent(passengers)}.%20Please%20send%20your%20best%20unlisted%20rate.`;
+            const whatsappUrl = `https://wa.me/447911123456?text=${message}`;
+            whatsappLink.setAttribute('href', whatsappUrl);
+            modalBackdrop.classList.remove('hidden');
+        });
+
+        const closeModal = () => modalBackdrop.classList.add('hidden');
+        modalClose.addEventListener('click', closeModal);
+        modalBackdrop.addEventListener('click', (event) => {
+            if (event.target === modalBackdrop) {
+                closeModal();
+            }
+        });
+
+        const tabs = document.querySelectorAll('.flight-widget-tabs .tab');
+        tabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                tabs.forEach((item) => item.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+
+        const countdown = () => {
+            const now = new Date();
+            const nextMidnight = new Date(now);
+            nextMidnight.setHours(24, 0, 0, 0);
+            const diff = nextMidnight - now;
+            const seconds = Math.floor((diff / 1000) % 60);
+            const minutes = Math.floor((diff / (1000 * 60)) % 60);
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        };
+        countdown();
+        setInterval(countdown, 1000);
+
+        const testimonials = document.querySelectorAll('.testimonial-card');
+        const dots = document.querySelectorAll('.dot');
+        let testimonialIndex = 0;
+
+        const showTestimonial = (index) => {
+            testimonials.forEach((card, cardIndex) => {
+                card.classList.toggle('active', cardIndex === index);
+            });
+            dots.forEach((dot, dotIndex) => {
+                dot.classList.toggle('active', dotIndex === index);
+            });
+        };
+
+        dots.forEach((dot) => {
+            dot.addEventListener('click', () => {
+                testimonialIndex = Number(dot.dataset.index);
+                showTestimonial(testimonialIndex);
+            });
+        });
+
+        setInterval(() => {
+            testimonialIndex = (testimonialIndex + 1) % testimonials.length;
+            showTestimonial(testimonialIndex);
+        }, 6000);
+    </script>
+    <script src="layout.js"></script>
+</body>
+</html>

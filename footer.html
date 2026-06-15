@@ -1,0 +1,69 @@
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h2>ZCast Client Travel</h2>
+            <p>Precision travel engineering for the discerning explorer. ATOL Protected & IATA Accredited.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html#about">About Us</a>
+            <a href="index.html#deals">Flight Destinations</a>
+        </div>
+        <div class="footer-links">
+            <h3>Support</h3>
+            <a href="index.html#contact">Contact Us</a>
+            <a href="#">My Bookings</a>
+            <a href="#">FAQs</a>
+        </div>
+        <div class="footer-links">
+            <h3>Legal</h3>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookies Policy</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 ZCast Client Travel. All rights reserved.</p>
+        <p>Licence No. 12345 · IATA 96-0 0000 0</p>
+    </div>
+</footer>
+
+<style>
+    @media (max-width: 768px) {
+        .footer-inner {
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .footer-bottom {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+    @media (max-width: 480px) {
+        .footer-inner {
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            padding: 0 1rem;
+        }
+        .footer-brand h2 {
+            font-size: 1rem;
+        }
+        .footer-brand p {
+            font-size: 0.85rem;
+        }
+        .footer-links h3 {
+            font-size: 0.95rem;
+            margin-bottom: 0.75rem;
+        }
+        .footer-links a {
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+        .footer-bottom {
+            padding: 1rem;
+            font-size: 0.75rem;
+            gap: 0.5rem;
+        }
+    }
+</style>

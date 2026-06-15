@@ -1,0 +1,61 @@
+<div class="utility-bar">
+    <div class="utility-inner">
+        <div class="utility-left">
+            <span class="utility-badge">Trustpilot 5-Star Rated Travel Expert</span>
+        </div>
+        <div class="utility-right">
+            <a href="tel:+442081234567">+44 (0) 208 123 4567</a>
+            <span>Open 24/7 for Bookings</span>
+        </div>
+    </div>
+</div>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html">ZCast Client Travel</a>
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="flights.html">Flight Destinations</a>
+            <a href="holiday.html">Holiday Packages</a>
+            <a href="about.html#about">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a class="button button-primary" href="index.html#contact">Get A Quote</a>
+    </div>
+</header>
+
+<style>
+    @media (max-width: 768px) {
+        .header-inner {
+            flex-wrap: wrap;
+        }
+        .site-nav {
+            gap: 1rem;
+            font-size: 0.95rem;
+        }
+    }
+    @media (max-width: 480px) {
+        .header-inner {
+            padding: 0.5rem 1rem;
+        }
+        .brand {
+            font-size: 1rem;
+            flex: 1;
+        }
+        .site-nav {
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            order: 3;
+            width: 100%;
+            justify-content: center;
+            margin-top: 0.5rem;
+        }
+        .site-nav a {
+            padding: 0.35rem 0.5rem;
+        }
+        .button.button-primary {
+            padding: 0.65rem 1rem;
+            font-size: 0.85rem;
+            white-space: nowrap;
+        }
+    }
+</style>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Holiday Packages | ZCast Travel</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#a7c8ff",
+                        "primary-fixed": "#d5e3ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#705d00",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffdbcc",
+                        "secondary": "#a04100",
+                        "tertiary-fixed": "#ffe16d",
+                        "primary-container": "#003366",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "on-tertiary-fixed": "#221b00",
+                        "surface-tint": "#3a5f94",
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fe6b00",
+                        "background": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#544600",
+                        "on-secondary-container": "#572000",
+                        "surface-bright": "#f8f9fa",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-fixed-dim": "#ffb693",
+                        "on-secondary-fixed": "#351000",
+                        "surface-container": "#edeeef",
+                        "primary": "#001e40",
+                        "on-primary-fixed": "#001b3c",
+                        "tertiary-fixed-dim": "#e9c400",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#4c3e00",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2e3132",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#7a3000",
+                        "inverse-primary": "#a7c8ff",
+                        "on-primary-container": "#799dd6",
+                        "surface": "#f8f9fa",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c3c6d1",
+                        "on-background": "#191c1d",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#c9a900",
+                        "outline": "#737780",
+                        "on-surface-variant": "#43474f",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-highest": "#e1e3e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "headline-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f3f5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #001e40;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+    <div id="global-header"></div>
+    <main>
+        <!-- Section 1: Experiential Hero Banner -->
+        <section class="relative h-[600px] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_XfKfdmfaYINtY4tz8068Z3W_MJnQgXj26SxvI_9ycwXC_5Ipk55dJ1VoNLATzc3a2ACdqjfXMkpg5wf8jmeXH7v5FT1MUR273pqj7B15Sffi9Hs5qg3PuYrjzYFH9iap38fMVc1q8Y7xRG2HWCv_qSqvxQYaze1BDfC2X7c6T3JXaDeFoDh54gkaQuMvlKwrhVmSkOsVuYctj5tU9XgPnFDZE0txSKBe7UB-1aMftQIrCiPeH-nSATW9xOaSBfd8VbYqh-xB5LVj" alt="Amalfi Coast sunset" />
+                <div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-transparent"></div>
+            </div>
+            <div class="relative z-10 px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="max-w-2xl">
+                    <h1 class="font-headline-xl text-headline-xl text-on-primary mb-stack-md">Tailor-Made Holiday Packages Built Around You.</h1>
+                    <p class="text-on-primary opacity-90 text-body-lg mb-stack-lg font-body-lg">Discover exclusive global escapes, curated by travel experts to match your unique rhythm and refined tastes.</p>
+                    <div class="flex gap-stack-md">
+                        <button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-headline-md hover:bg-opacity-90 transition-all shadow-lg">Start Exploring</button>
+                        <button class="border-2 border-on-primary text-on-primary px-8 py-4 rounded-lg font-headline-md hover:bg-on-primary hover:text-primary transition-all">View Collections</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Dynamic Category Filter Row -->
+        <section class="bg-surface py-stack-lg border-b border-outline-variant">
+            <div class="px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <button class="px-8 py-3 rounded-full bg-primary text-on-primary font-label-md shadow-md">All Packages</button>
+                    <button class="px-8 py-3 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim transition-colors font-label-md">Luxury Beach</button>
+                    <button class="px-8 py-3 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim transition-colors font-label-md">Family Adventures</button>
+                    <button class="px-8 py-3 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim transition-colors font-label-md">Cultural Tours</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: The Main Master Holiday Package Matrix -->
+        <section class="py-stack-lg">
+            <div class="px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                    <!-- Package Card 1 -->
+                    <div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="relative h-64 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeMVw4tUoufKDVdojpl1BREt_s5YpoftwNqJY8-j3qQYf6SaFnJKynfqGqdabTcY7eFFkVn8x78BHBhzrZea6CAUFLLM5YhjGjaIbNAnwkU0zjm77ORSEY8Qw2iKzFQzx-MgOz5YaOM1La0NQvfXgc5zEdBKk5s75kIhCr-nr2VyBjHj4Qj6IjSSbhyuwYsupSwIolVSL4uNI_Q2BmUy6HKo8QeDO8X6p629Gi2wHipv6pIsyDC0_qqk_9HgkheWEEOgasIg_lrB_i" alt="Maldives" />
+                            <div class="absolute top-4 right-4 bg-primary/90 text-on-primary px-3 py-1 rounded-full text-label-md">7 Nights</div>
+                        </div>
+                        <div class="p-gutter">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline-md text-headline-md text-primary">Maldives Serenity Escape</h3>
+                                <div class="flex text-tertiary-container">
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                </div>
+                            </div>
+                            <p class="text-on-surface-variant mb-6 font-body-md">All-inclusive overwater villa experience with private seaplane transfers.</p>
+                            <div class="flex items-center gap-6 mb-8 py-4 border-y border-outline-variant">
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">restaurant</span>
+                                    <span class="text-label-sm">Meals</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">directions_car</span>
+                                    <span class="text-label-sm">Transfer</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">flight</span>
+                                    <span class="text-label-sm">Flights</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-label-sm text-on-surface-variant uppercase block">From</span>
+                                    <span class="text-headline-md font-bold text-primary">£2,499 pp</span>
+                                </div>
+                                <button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-lg font-label-md hover:opacity-90 active:scale-95 transition-all">Get Package Quote</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Package Card 2 -->
+                    <div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="relative h-64 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD76066m2lcWpWyKPqoS4psRXwFcQYfdoV-YyfW3bjXIP_5639D6g8cp9L57GTP_KgB4Tt0jAmK1YXMbha8bzz61210EZXKfgXwzfE6WcknFFz3n92lsQPa-Gojdku-pwqDhXW8d5h_l6OyXNuanLqTlZHzgu8U2orOkF9kxGZ98Kh-m0ndP9ITIVLUqGQKwvRlSuAZt3gfCUr5qQL1JTJz-vqgfrPILbzKtv-JKeEwndUoI-jVujWH4zs-h0sHL9UXD9ISQoH_WdfS" alt="Amalfi Coast" />
+                            <div class="absolute top-4 right-4 bg-primary/90 text-on-primary px-3 py-1 rounded-full text-label-md">10 Nights</div>
+                        </div>
+                        <div class="p-gutter">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline-md text-headline-md text-primary">Amalfi Coast Grand Tour</h3>
+                                <div class="flex text-tertiary-container">
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                </div>
+                            </div>
+                            <p class="text-on-surface-variant mb-6 font-body-md">Boutique heritage hotels and private wine tasting tours in Positano.</p>
+                            <div class="flex items-center gap-6 mb-8 py-4 border-y border-outline-variant">
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">restaurant</span>
+                                    <span class="text-label-sm">Meals</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">directions_car</span>
+                                    <span class="text-label-sm">Transfer</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">flight</span>
+                                    <span class="text-label-sm">Flights</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-label-sm text-on-surface-variant uppercase block">From</span>
+                                    <span class="text-headline-md font-bold text-primary">£3,150 pp</span>
+                                </div>
+                                <button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-lg font-label-md hover:opacity-90 active:scale-95 transition-all">Get Package Quote</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Package Card 3 -->
+                    <div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="relative h-64 overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB8XH_HNL1bkcMoAlIgTZdB7SLHsQvq3zkhD722XW9WWZk1tDLDP-1N3G66EEcPiyBP4fIpYGTaCZNExjrLBdS0jdvJSivGvDB_51UaR-7ndCIMURkHJlHWLxDa_sz2E-s8dKhXiWTDQtTH54WHikf5efuhJnIabhtxAHpQvNGo46VIyK3aXYMnS3EwjzuQUgxP8yyziPPtZn48mAUVEd0oslsLeagLTXiFu5cupoZrBcQmHD2EYb2aFh94BDyMu3wvFvRZ8A9TgGu" alt="Serengeti Safari" />
+                            <div class="absolute top-4 right-4 bg-primary/90 text-on-primary px-3 py-1 rounded-full text-label-md">12 Nights</div>
+                        </div>
+                        <div class="p-gutter">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-headline-md text-headline-md text-primary">Serengeti Luxury Safari</h3>
+                                <div class="flex text-tertiary-container">
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                    <span class="material-symbols-outlined fill-icon text-[20px]">star</span>
+                                </div>
+                            </div>
+                            <p class="text-on-surface-variant mb-6 font-body-md">Elite tented camps with private expert-led game drives.</p>
+                            <div class="flex items-center gap-6 mb-8 py-4 border-y border-outline-variant">
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">restaurant</span>
+                                    <span class="text-label-sm">Meals</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">directions_car</span>
+                                    <span class="text-label-sm">Transfer</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-on-surface-variant">
+                                    <span class="material-symbols-outlined">flight</span>
+                                    <span class="text-label-sm">Flights</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-label-sm text-on-surface-variant uppercase block">From</span>
+                                    <span class="text-headline-md font-bold text-primary">£4,200 pp</span>
+                                </div>
+                                <button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-lg font-label-md hover:opacity-90 active:scale-95 transition-all">Get Package Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: The "Design Your Own Itinerary" Stepper -->
+        <section class="py-stack-lg bg-surface-container-low">
+            <div class="px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="bg-surface-container-lowest p-stack-lg rounded-2xl shadow-lg max-w-4xl mx-auto">
+                    <div class="text-center mb-stack-lg">
+                        <h2 class="font-headline-lg text-headline-lg text-primary">Design Your Own Itinerary</h2>
+                        <p class="text-on-surface-variant">Can't find the perfect fit? Let's build your dream getaway together.</p>
+                    </div>
+                    <!-- Progress Indicator -->
+                    <div class="flex items-center justify-between mb-stack-lg relative px-8">
+                        <div class="absolute top-1/2 left-8 right-8 h-1 bg-outline-variant -translate-y-1/2 z-0"></div>
+                        <div class="relative z-10 flex flex-col items-center">
+                            <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold">1</div>
+                            <span class="text-label-sm mt-2 text-primary">Destination</span>
+                        </div>
+                        <div class="relative z-10 flex flex-col items-center">
+                            <div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold">2</div>
+                            <span class="text-label-sm mt-2 text-on-surface-variant">Budget</span>
+                        </div>
+                        <div class="relative z-10 flex flex-col items-center">
+                            <div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold">3</div>
+                            <span class="text-label-sm mt-2 text-on-surface-variant">Duration</span>
+                        </div>
+                    </div>
+                    <form class="space-y-stack-lg" id="itinerary-stepper">
+                        <!-- Step 1 Content -->
+                        <div class="space-y-gutter" id="step-1">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                                <div>
+                                    <label class="block text-label-md text-primary mb-2">Primary Destination</label>
+                                    <select class="w-full p-4 border-2 border-outline-variant rounded-lg focus:border-primary focus:ring-0 transition-colors">
+                                        <option>Select a region...</option>
+                                        <option>Europe</option>
+                                        <option>Asia-Pacific</option>
+                                        <option>Americas</option>
+                                        <option>Africa &amp; Middle East</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-label-md text-primary mb-2">Interest Type</label>
+                                    <select class="w-full p-4 border-2 border-outline-variant rounded-lg focus:border-primary focus:ring-0 transition-colors">
+                                        <option>Select an interest...</option>
+                                        <option>Adventure</option>
+                                        <option>Relaxation</option>
+                                        <option>Gastronomy</option>
+                                        <option>Culture &amp; Heritage</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-end gap-4 mt-stack-lg">
+                            <button class="px-8 py-3 rounded-lg border-2 border-primary text-primary font-label-md hover:bg-primary/5" type="button">Save for Later</button>
+                            <button class="bg-primary text-on-primary px-10 py-3 rounded-lg font-label-md hover:bg-opacity-90 flex items-center gap-2" type="button">
+                                Next Step
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Early-Bird & Last-Minute Discount Promo Banner -->
+        <section class="py-stack-lg">
+            <div class="px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="relative rounded-2xl overflow-hidden bg-primary p-12 flex flex-col md:flex-row items-center justify-between gap-gutter">
+                    <div class="absolute inset-0 opacity-10"></div>
+                    <div class="relative z-10 md:max-w-xl text-center md:text-left">
+                        <span class="inline-block px-4 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-label-sm font-bold mb-4 uppercase tracking-widest">Exclusive Offers</span>
+                        <h2 class="font-headline-lg text-headline-lg text-on-primary mb-4">Save up to 30% on Seasonal Escapes</h2>
+                        <p class="text-on-primary opacity-80 font-body-md">Secure your spot 6 months in advance for Early-Bird pricing, or grab one of our hand-picked last-minute deals to departing destinations.</p>
+                    </div>
+                    <div class="relative z-10 flex flex-col items-center md:items-end gap-4">
+                        <div class="text-on-primary text-center md:text-right">
+                            <span class="block text-label-sm opacity-70">Valid until Dec 31st</span>
+                            <span class="font-headline-xl text-tertiary-fixed">LAST30</span>
+                        </div>
+                        <button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-headline-md hover:scale-105 transition-all shadow-xl">Claim Discount</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Complete Peace of Mind Booking Protection Guarantee -->
+        <section class="py-stack-lg bg-surface-container">
+            <div class="px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="text-center mb-stack-lg">
+                    <h2 class="font-headline-lg text-headline-lg text-primary">Complete Peace of Mind</h2>
+                    <p class="text-on-surface-variant max-w-2xl mx-auto">We take the security of your travel arrangements seriously. Your investment is protected from start to finish.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <div class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant text-center flex flex-col items-center">
+                        <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center text-primary mb-4">
+                            <span class="material-symbols-outlined text-[32px] fill-icon">verified_user</span>
+                        </div>
+                        <h4 class="font-headline-md text-headline-md text-primary mb-2">ATOL Protected</h4>
+                        <p class="text-on-surface-variant text-body-md">Financial security for every flight-inclusive holiday package we offer.</p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant text-center flex flex-col items-center">
+                        <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center text-primary mb-4">
+                            <span class="material-symbols-outlined text-[32px] fill-icon">flight_takeoff</span>
+                        </div>
+                        <h4 class="font-headline-md text-headline-md text-primary mb-2">IATA Accredited</h4>
+                        <p class="text-on-surface-variant text-body-md">Recognized industry standards for worldwide air travel excellence.</p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant text-center flex flex-col items-center">
+                        <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center text-primary mb-4">
+                            <span class="material-symbols-outlined text-[32px] fill-icon">support_agent</span>
+                        </div>
+                        <h4 class="font-headline-md text-headline-md text-primary mb-2">24/7 Global Support</h4>
+                        <p class="text-on-surface-variant text-body-md">Dedicated concierge support at every stage of your journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="global-footer"></div>
+
+    <script>
+        // Simple interactive handling for the filter buttons
+        const filterButtons = document.querySelectorAll('button.rounded-full');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-on-primary');
+                    b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                });
+                btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+                btn.classList.add('bg-primary', 'text-on-primary');
+            });
+        });
+
+        // Hover micro-interactions for package cards
+        const cards = document.querySelectorAll('.group');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const img = card.querySelector('img');
+                if (img) img.style.transform = 'scale(1.05)';
+            });
+            card.addEventListener('mouseleave', () => {
+                const img = card.querySelector('img');
+                if (img) img.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+    <script src="layout.js"></script>
+</body>
+</html>

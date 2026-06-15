@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Us | ZCast Travel</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, rgba(0, 30, 64, 0.85) 0%, rgba(12, 59, 107, 0.85) 100%), url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 40px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 107, 0, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .contact-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(254, 107, 0, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .contact-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 52px;
+            font-weight: 700;
+            margin: 0 0 24px 0;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+        }
+
+        .contact-hero p {
+            font-family: 'Inter', sans-serif;
+            font-size: 20px;
+            margin: 0;
+            opacity: 0.95;
+            line-height: 1.5;
+            font-weight: 400;
+        }
+
+        .contact-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+            padding: 80px 40px;
+            background: #f8f9fa;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-card:hover {
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+            transform: translateY(-4px);
+        }
+
+        .contact-card-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 32px;
+        }
+
+        .contact-card-icon.phone {
+            background: rgba(0, 51, 102, 0.1);
+            color: #003366;
+        }
+
+        .contact-card-icon.whatsapp {
+            background: rgba(37, 211, 102, 0.1);
+            color: #25D366;
+        }
+
+        .contact-card-icon.email {
+            background: rgba(254, 225, 109, 0.2);
+            color: #a88800;
+        }
+
+        .contact-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: #001e40;
+            margin: 0 0 20px 0;
+        }
+
+        .contact-card-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+        }
+
+        .contact-card-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .contact-card-label {
+            font-size: 12px;
+            color: #5b6675;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+            display: block;
+        }
+
+        .contact-card a {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: #001e40;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .contact-card a:hover {
+            color: #ff6900;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin-top: auto;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ea752;
+            transform: translateY(-2px);
+        }
+
+        .contact-section {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 40px;
+            font-weight: 700;
+            color: #001e40;
+            margin: 0 0 16px 0;
+        }
+
+        .contact-section-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            color: #5b6675;
+            margin: 0 0 40px 0;
+            line-height: 1.6;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .form-left {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .form-security {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #5b6675;
+            margin-top: 16px;
+        }
+
+        .form-security span {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .form-security .material-symbols-outlined {
+            color: #ff6900;
+            font-size: 20px;
+        }
+
+        .form-right {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            color: #001e40;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 12px 16px;
+            border: 1px solid rgba(15, 23, 42, 0.12);
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: white;
+            color: #001e40;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #003366;
+            box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.1);
+        }
+
+        .form-submit {
+            background: #ff6900;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .form-submit:hover {
+            background: #d64f00;
+            transform: translateY(-2px);
+        }
+
+        .form-submit:active {
+            transform: translateY(0);
+        }
+
+        .location-section {
+            background: #f8f9fa;
+            padding: 80px 40px;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: start;
+        }
+
+        .location-card {
+            background: white;
+            padding: 32px;
+            border-radius: 16px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+
+        .location-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: #001e40;
+            margin: 0 0 16px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .location-card.hq {
+            background: #001e40;
+            color: white;
+        }
+
+        .location-card.hq h3 {
+            color: white;
+        }
+
+        .location-hours {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .location-hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+        }
+
+        .location-card.hq .location-hours-item {
+            border-bottom-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .location-card.hq .location-hours-item:last-child {
+            border-bottom: none;
+        }
+
+        .location-hours-label {
+            font-size: 14px;
+            color: #5b6675;
+        }
+
+        .location-card.hq .location-hours-label {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .location-hours-time {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            color: #001e40;
+        }
+
+        .location-card.hq .location-hours-time {
+            color: white;
+        }
+
+        .location-closed {
+            color: #ff6900;
+        }
+
+        .hq-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #ffb693;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 16px;
+            transition: all 0.2s ease;
+        }
+
+        .hq-button:hover {
+            transform: translateX(4px);
+        }
+
+        .map-container {
+            position: relative;
+            height: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+
+        .map-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(40%) opacity(0.9);
+        }
+
+        .map-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(0, 30, 64, 0.2) 0%, rgba(254, 107, 0, 0.05) 100%);
+        }
+
+        .map-pin {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .map-pin-icon {
+            width: 56px;
+            height: 56px;
+            background: #ff6900;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 10px 28px rgba(255, 105, 0, 0.3);
+            animation: bounce 2s infinite;
+        }
+
+        .map-label {
+            background: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            color: #001e40;
+            white-space: nowrap;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .emergency-section {
+            background: linear-gradient(135deg, rgba(186, 26, 26, 0.8) 0%, rgba(139, 0, 0, 0.8) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVCXrYcoKYpEr0lQ7wrlAOtRs2nEKZGalUuForqcVzh0BrZTWBH2SIGAoScOs7OKz1BvosdkJZn-bY0iEwRpnUF1CgE0r-KqE0WYPJgxfWgVDn3uJowR0az14LpXRD6myUKWI735njMD6zuuzOQ5ZTc-q2PSfp9G8bUWsxLBm84X_UI-_efbNlQYHgb1frWtMN1AA-g0BksSdrQTSr-kbvqfgpV3152FLoXwcA5_JwSjlfo4KqgxH-hG1xe628vvZZ0U7bq5jWzNvX');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 80px 40px;
+            margin: 80px auto;
+            border-radius: 20px;
+            border-left: 8px solid #ba1a1a;
+            max-width: 1200px;
+            width: calc(100% - 80px);
+            box-sizing: border-box;
+        }
+
+        .emergency-content {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: center;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .emergency-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            width: 100%;
+        }
+
+        .emergency-icon {
+            font-size: 48px;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .emergency-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: white;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .emergency-text p {
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            color: white;
+            line-height: 1.6;
+            margin-top: 12px;
+            opacity: 0.95;
+            max-width: 700px;
+        }
+
+        .emergency-phone {
+            background: #ba1a1a;
+            color: white;
+            padding: 24px 48px;
+            border-radius: 12px;
+            text-align: center;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            white-space: nowrap;
+            box-shadow: 0 10px 28px rgba(186, 26, 26, 0.3);
+        }
+
+        .emergency-phone:hover {
+            background: #8a1515;
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(186, 26, 26, 0.4);
+        }
+
+        .emergency-subtext {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 12px;
+            text-align: center;
+            color: white;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        @media (max-width: 768px) {
+            .contact-hero {
+                padding: 80px 24px;
+            }
+            .contact-hero h1 {
+                font-size: 36px;
+            }
+            .contact-hero p {
+                font-size: 16px;
+            }
+            .contact-cards {
+                grid-template-columns: 1fr;
+                padding: 60px 24px;
+                gap: 24px;
+            }
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-left {
+                order: 2;
+            }
+            .form-right {
+                order: 1;
+            }
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+            .map-container {
+                height: 300px;
+            }
+            .emergency-section {
+                margin: 60px 16px;
+                padding: 60px 24px;
+                width: calc(100% - 32px);
+            }
+            .emergency-phone {
+                padding: 20px 32px;
+                font-size: 16px;
+                width: 100%;
+            }
+            .emergency-text h2 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-hero {
+                padding: 60px 16px;
+            }
+            .contact-hero h1 {
+                font-size: 24px;
+            }
+            .contact-hero p {
+                font-size: 14px;
+            }
+            .contact-cards {
+                padding: 40px 16px;
+                gap: 16px;
+            }
+            .contact-card {
+                padding: 24px;
+            }
+            .contact-card-icon {
+                width: 48px;
+                height: 48px;
+                font-size: 28px;
+            }
+            .contact-card h3 {
+                font-size: 18px;
+            }
+            .contact-section {
+                padding: 40px 16px;
+            }
+            .contact-section-title {
+                font-size: 28px;
+            }
+            .contact-section-subtitle {
+                font-size: 16px;
+            }
+            .form-right {
+                padding: 24px;
+            }
+            .form-group {
+                margin-bottom: 16px;
+            }
+            .form-group label {
+                font-size: 13px;
+            }
+            .form-group input,
+            .form-group textarea {
+                font-size: 14px;
+                padding: 10px 12px;
+            }
+            .form-submit {
+                padding: 14px 24px;
+                font-size: 13px;
+            }
+            .form-security {
+                font-size: 12px;
+                gap: 8px;
+            }
+            .form-security .material-symbols-outlined {
+                font-size: 16px;
+            }
+            .location-section {
+                padding: 40px 16px;
+            }
+            .location-card {
+                padding: 24px;
+            }
+            .location-card h3 {
+                font-size: 16px;
+            }
+            .location-hours-item {
+                padding-bottom: 8px;
+            }
+            .map-container {
+                height: 250px;
+            }
+            .map-label {
+                padding: 6px 12px;
+                font-size: 12px;
+            }
+            .emergency-section {
+                margin: 40px 12px;
+                padding: 40px 16px;
+                width: calc(100% - 24px);
+                border-radius: 12px;
+            }
+            .emergency-content {
+                gap: 16px;
+            }
+            .emergency-icon {
+                font-size: 40px;
+            }
+            .emergency-text h2 {
+                font-size: 20px;
+            }
+            .emergency-text p {
+                font-size: 14px;
+            }
+            .emergency-phone {
+                padding: 16px 24px;
+                font-size: 14px;
+                border-radius: 8px;
+            }
+            .emergency-subtext {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body class="page-shell">
+    <div id="global-header"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <h1>We Are Here to Help Secure Your Next Journey.</h1>
+                <p>Experience the pinnacle of travel logistics. Our dedicated specialists are ready to orchestrate your global movements with precision and care.</p>
+            </div>
+        </section>
+
+        <!-- Contact Cards Section -->
+        <div class="contact-cards">
+            <!-- Phone -->
+            <div class="contact-card">
+                <div class="contact-card-icon phone">
+                    <span class="material-symbols-outlined">phone_in_talk</span>
+                </div>
+                <h3>Immediate Hotline</h3>
+                <div class="contact-card-item">
+                    <span class="contact-card-label">Priority Support</span>
+                    <a href="tel:+18001234567">+1 (800) 123-4567</a>
+                </div>
+                <div class="contact-card-item">
+                    <span class="contact-card-label">Global Concierge</span>
+                    <a href="tel:+442079460000">+44 20 7946 0000</a>
+                </div>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="contact-card">
+                <div class="contact-card-icon whatsapp">
+                    <span class="material-symbols-outlined">chat</span>
+                </div>
+                <h3>Instant WhatsApp</h3>
+                <p style="color: #5b6675; margin: 0 0 20px 0; font-size: 16px;">Connect directly with our travel designers for rapid inquiries and updates.</p>
+                <a href="https://wa.me/18001234567" class="whatsapp-btn">
+                    <span class="material-symbols-outlined">forum</span>
+                    START CHAT
+                </a>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-card">
+                <div class="contact-card-icon email">
+                    <span class="material-symbols-outlined">mail</span>
+                </div>
+                <h3>Corporate Desks</h3>
+                <div class="contact-card-item">
+                    <span class="contact-card-label">Global Sales</span>
+                    <a href="mailto:sales@zcasttravel.com">sales@zcasttravel.com</a>
+                </div>
+                <div class="contact-card-item">
+                    <span class="contact-card-label">Travel Support</span>
+                    <a href="mailto:support@zcasttravel.com">support@zcasttravel.com</a>
+                </div>
+                <div class="contact-card-item">
+                    <span class="contact-card-label">Business Solutions</span>
+                    <a href="mailto:business@zcasttravel.com">business@zcasttravel.com</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form Section -->
+        <section style="background: #f3f4f5;">
+            <div class="contact-section">
+                <div class="form-grid">
+                    <div class="form-left">
+                        <h2 class="contact-section-title">Send a Message</h2>
+                        <p class="contact-section-subtitle">Prefer a formal inquiry? Our team typically responds within 2 business hours to all digital submissions.</p>
+                        <div class="form-security">
+                            <span class="material-symbols-outlined">verified_user</span>
+                            <span>Secure SSL Encrypted Channel</span>
+                        </div>
+                        <div class="form-security">
+                            <span class="material-symbols-outlined">lock</span>
+                            <span>Confidential Data Handling</span>
+                        </div>
+                    </div>
+
+                    <div class="form-right">
+                        <form id="contactForm">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px;">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" placeholder="John Doe" required />
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address</label>
+                                    <input type="email" placeholder="john@example.com" required />
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="+1 (555) 000-0000" />
+                            </div>
+                            <div class="form-group">
+                                <label>How can we help?</label>
+                                <textarea placeholder="Describe your travel requirements..." required rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="form-submit">
+                                SUBMIT ENQUIRY
+                                <span class="material-symbols-outlined">send</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location-section">
+            <div class="location-grid">
+                <div>
+                    <div class="location-card">
+                        <h3>
+                            <span class="material-symbols-outlined">schedule</span>
+                            Operational Hours
+                        </h3>
+                        <div class="location-hours">
+                            <div class="location-hours-item">
+                                <span class="location-hours-label">Monday - Friday</span>
+                                <span class="location-hours-time">09:00 - 18:00</span>
+                            </div>
+                            <div class="location-hours-item">
+                                <span class="location-hours-label">Saturday</span>
+                                <span class="location-hours-time">10:00 - 16:00</span>
+                            </div>
+                            <div class="location-hours-item">
+                                <span class="location-hours-label">Sunday</span>
+                                <span class="location-hours-time location-closed">Closed (Emergency Only)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-card hq" style="margin-top: 24px;">
+                        <h3>
+                            <span class="material-symbols-outlined">business</span>
+                            Corporate Headquarters
+                        </h3>
+                        <p style="margin: 16px 0; font-size: 16px;">124 Premium Plaza, Mayfair</p>
+                        <p style="margin: 0 0 16px 0; font-size: 16px;">London, W1J 7JZ, United Kingdom</p>
+                        <a href="#" class="hq-button">
+                            GET DIRECTIONS
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVCXrYcoKYpEr0lQ7wrlAOtRs2nEKZGalUuForqcVzh0BrZTWBH2SIGAoScOs7OKz1BvosdkJZn-bY0iEwRpnUF1CgE0r-KqE0WYPJgxfWgVDn3uJowR0az14LpXRD6myUKWI735njMD6zuuzOQ5ZTc-q2PSfp9G8bUWsxLBm84X_UI-_efbNlQYHgb1frWtMN1AA-g0BksSdrQTSr-kbvqfgpV3152FLoXwcA5_JwSjlfo4KqgxH-hG1xe628vvZZ0U7bq5jWzNvX" alt="London Headquarters Map" />
+                    <div class="map-overlay"></div>
+                    <div class="map-pin">
+                        <div class="map-pin-icon">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div class="map-label">Global Premium Hub</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Section -->
+        <section class="emergency-section">
+            <div class="emergency-content">
+                <div class="emergency-info">
+                    <div class="emergency-icon">
+                        <span class="material-symbols-outlined">emergency_home</span>
+                    </div>
+                    <div class="emergency-text">
+                        <h2>24/7 Global Disruption Desk</h2>
+                        <p>Flight cancellation or urgent change? Our rapid-response team is available 24/7/365 to manage disruption logistics and ensure your journey remains on track.</p>
+                    </div>
+                </div>
+                <a href="tel:+18885555555" class="emergency-phone">
+                    CALL: 1-888-SUPPORT
+                </a>
+                <p class="emergency-subtext">Strictly for current travelers and urgent disruptions.</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="global-footer"></div>
+
+    <script>
+        document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalContent = btn.innerHTML;
+            
+            btn.innerHTML = '<span class="material-symbols-outlined" style="animation: spin 1s linear infinite;">progress_activity</span> SENDING...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined">check_circle</span> SENT SUCCESSFULLY';
+                btn.style.background = '#4caf50';
+                this.reset();
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.style.background = '#ff6900';
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+
+    <script src="layout.js"></script>
+</body>
+</html>
+

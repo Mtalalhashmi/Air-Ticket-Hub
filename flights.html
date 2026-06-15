@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flight Destinations | ZCast Client Travel</title>
+    <meta name="description" content="Discover top flight destinations and private channel airfare with ZCast Client Travel. Search premium routes and unlock unlisted corporate prices." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="page-shell">
+        <div id="global-header"></div>
+        <main>
+            <section class="hero-section">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-copy">
+                        <span class="eyebrow">Flight Destinations</span>
+                        <h1>Explore premium airline routes with instant access to unlisted fares.</h1>
+                        <p>Search top markets from London and Manchester, compare private channel quotes, and get direct support for every itinerary.</p>
+                        <div class="hero-stats">
+                            <div>
+                                <strong>50+</strong>
+                                <span>Global destinations</span>
+                            </div>
+                            <div>
+                                <strong>24/7</strong>
+                                <span>Booking support</span>
+                            </div>
+                            <div>
+                                <strong>100%</strong>
+                                <span>ATOL protected</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flight-widget card">
+                        <div class="flight-widget-tabs">
+                            <button class="tab active" type="button">Flights</button>
+                            <button class="tab" type="button">Holidays</button>
+                        </div>
+                        <form id="flight-form" class="flight-form">
+                            <div class="flight-grid">
+                                <label class="flight-field">
+                                    <span>From</span>
+                                    <div class="input-wrap" data-icon="⌖">
+                                        <input id="from-input" type="text" placeholder="London (LHR)" required />
+                                    </div>
+                                </label>
+                                <label class="flight-field">
+                                    <span>To</span>
+                                    <div class="input-wrap" data-icon="✈">
+                                        <input id="to-input" type="text" placeholder="Dubai (DXB)" required />
+                                    </div>
+                                </label>
+                                <label class="flight-field">
+                                    <span>Departure</span>
+                                    <div class="input-wrap" data-icon="📅">
+                                        <input id="date-input" type="date" required />
+                                    </div>
+                                </label>
+                                <label class="flight-field">
+                                    <span>Passengers</span>
+                                    <div class="input-wrap" data-icon="👤">
+                                        <select id="passenger-input">
+                                            <option>1 Passenger, Economy</option>
+                                            <option>2 Passengers, Premium Economy</option>
+                                            <option>1 Passenger, Business</option>
+                                            <option>2 Passengers, First Class</option>
+                                        </select>
+                                    </div>
+                                </label>
+                            </div>
+                            <button type="submit" class="button button-secondary button-full">Request Route Quote</button>
+                            <p class="widget-note">*Submit your route details and receive a tailored WhatsApp quote.</p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-heading centered">
+                <p class="section-subtitle">Popular Regions</p>
+                <h2>Flight markets our clients book most often</h2>
+            </section>
+
+            <div class="destination-list">
+                <article class="deal-card">
+                    <div class="deal-image" style="background-image:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">North America</p>
+                        <span>London to New York, Los Angeles & Toronto</span>
+                        <div class="deal-price">
+                            <strong>Corporate fares from £579*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">Asia Pacific</p>
+                        <span>London to Singapore, Manila & Bangkok</span>
+                        <div class="deal-price">
+                            <strong>Premium cabin access from £679*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image" style="background-image:url('https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">Middle East</p>
+                        <span>London to Dubai, Doha & Abu Dhabi</span>
+                        <div class="deal-price">
+                            <strong>Business class from £449*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image" style="background-image:url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">Africa</p>
+                        <span>London to Lagos, Nairobi & Johannesburg</span>
+                        <div class="deal-price">
+                            <strong>Trusted carrier prices from £399*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image" style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">Europe</p>
+                        <span>London to Paris, Rome & Madrid</span>
+                        <div class="deal-price">
+                            <strong>Short-haul quotes from £149*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80');"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">Business Travel</p>
+                        <span>Executive itineraries with premium lounges & flexible change terms</span>
+                        <div class="deal-price">
+                            <strong>Mobile-managed bookings from £599*</strong>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <section class="section-heading">
+                <div>
+                    <p class="section-subtitle">Featured Routes</p>
+                    <h2>Ready-to-book destinations with exclusive route access</h2>
+                </div>
+                <a href="#contact" class="text-link">Contact our team</a>
+            </section>
+
+            <div class="deals-grid">
+                <article class="deal-card">
+                    <div class="deal-image"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">London to Lagos</p>
+                        <span>Direct and one-stop options with flexible departure dates</span>
+                        <div class="deal-price">
+                            <span class="strike">£765</span>
+                            <strong>£520*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image deal-image-2"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">London to Dubai</p>
+                        <span>Business & premium economy routes with private fares</span>
+                        <div class="deal-price">
+                            <span class="strike">£680</span>
+                            <strong>£429*</strong>
+                        </div>
+                    </div>
+                </article>
+                <article class="deal-card">
+                    <div class="deal-image deal-image-3"></div>
+                    <div class="deal-copy">
+                        <p class="deal-location">London to New York</p>
+                        <span>Corporate negotiated pricing on top transatlantic airlines</span>
+                        <div class="deal-price">
+                            <span class="strike">£845</span>
+                            <strong>£599*</strong>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <section class="faq-section">
+                <div class="section-heading centered">
+                    <p class="section-subtitle">FAQ</p>
+                    <h2>Questions about our destination and pricing process</h2>
+                </div>
+                <div class="faq-grid">
+                    <article class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>How do I get unlisted flight pricing?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Submit your route, travel dates and passenger details. Our agents then source private channel airline inventory and exclusive corporate rate offers.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Are the quotes protected?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. Every booking is supported with ATOL protection and our travel team handles airline changes, refunds and schedule updates.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Can you book group travel?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. We coordinate group itineraries, multi-city flights and corporate travel programmes across major carriers.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Do you support premium cabin requests?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we handle economy, premium economy, business and first-class requests with seat guarantees and lounge access options.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="promo-section">
+                <div class="promo-card">
+                    <div class="promo-copy">
+                        <span class="eyebrow">Need a detailed quote?</span>
+                        <h2>Share your destination and receive direct WhatsApp pricing in minutes.</h2>
+                        <p>We manage route sourcing, fare comparisons, and booking support so you can secure the best flight without searching dozens of sites.</p>
+                        <div class="promo-actions">
+                            <button class="button button-primary" id="open-modal">Send a Route Request</button>
+                            <a href="tel:+442081234567" class="button button-outline">Call our booking desk</a>
+                        </div>
+                    </div>
+                    <div class="promo-countdown">
+                        <div class="countdown-top">
+                            <h3>Booking support available</h3>
+                            <p>Live desk ready to help across all time zones.</p>
+                        </div>
+                        <div class="countdown-grid">
+                            <div><span>24</span><small>Hours</small></div>
+                            <div><span>7</span><small>Days</small></div>
+                            <div><span>365</span><small>Days</small></div>
+                            <div><span>100%</span><small>Protected</small></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div id="global-footer"></div>
+    </div>
+
+    <div class="modal-backdrop hidden" id="modal-backdrop">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close" aria-label="Close popup">×</button>
+            <div class="modal-content">
+                <h2 id="modal-title">Request a destination quote</h2>
+                <p>Fill out the hero form or message us on WhatsApp with your route details for a fast agent quote.</p>
+                <a class="button button-primary modal-whatsapp" id="whatsapp-link" href="#" target="_blank" rel="noreferrer">Message on WhatsApp</a>
+                <a class="modal-phone" href="tel:+442081234567">Call +44 (0) 208 123 4567</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const flightForm = document.getElementById('flight-form');
+        const whatsappLink = document.getElementById('whatsapp-link');
+        const modalBackdrop = document.getElementById('modal-backdrop');
+        const modalClose = document.getElementById('modal-close');
+        const openModal = document.getElementById('open-modal');
+
+        const showModal = () => modalBackdrop.classList.remove('hidden');
+        const closeModal = () => modalBackdrop.classList.add('hidden');
+
+        flightForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const from = document.getElementById('from-input').value.trim();
+            const to = document.getElementById('to-input').value.trim();
+            const date = document.getElementById('date-input').value;
+            const passengers = document.getElementById('passenger-input').value;
+            const message = `Hello ZCast,%0AI need a quote for a flight from ${encodeURIComponent(from)} to ${encodeURIComponent(to)} on ${encodeURIComponent(date)} for ${encodeURIComponent(passengers)}.%20Please%20send%20your%20best%20corporate%20rate.`;
+            const whatsappUrl = `https://wa.me/447911123456?text=${message}`;
+            whatsappLink.setAttribute('href', whatsappUrl);
+            showModal();
+        });
+
+        openModal.addEventListener('click', () => {
+            const message = 'Hello ZCast, I would like a destination quote. Please send your best fares.';
+            whatsappLink.setAttribute('href', `https://wa.me/447911123456?text=${encodeURIComponent(message)}`);
+            showModal();
+        });
+
+        modalClose.addEventListener('click', closeModal);
+        modalBackdrop.addEventListener('click', (event) => {
+            if (event.target === modalBackdrop) closeModal();
+        });
+
+        document.querySelectorAll('.faq-question').forEach((button) => {
+            button.addEventListener('click', () => {
+                const item = button.closest('.faq-item');
+                item.classList.toggle('active');
+                const icon = button.querySelector('span:last-child');
+                if (item.classList.contains('active')) {
+                    icon.textContent = '−';
+                } else {
+                    icon.textContent = '+';
+                }
+            });
+        });
+
+        const tabs = document.querySelectorAll('.flight-widget-tabs .tab');
+        tabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                tabs.forEach((item) => item.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+    </script>
+    <script src="layout.js"></script>
+</body>
+</html>
